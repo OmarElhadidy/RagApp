@@ -1,0 +1,8 @@
+{
+  "name": "Base line",
+  "average_precision": 0.46166666666666667,
+  "average_recall": 0.6841666666666667,
+  "average_f1": 0.5513139393939394,
+  "average_mrr": 0.83,
+  "end_to_end_accuracy": 0.89
+}
